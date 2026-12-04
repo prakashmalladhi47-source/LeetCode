@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0001-two-sum) |
 | [0078-subsets](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0078-subsets) |
 | [0204-count-primes](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0204-count-primes) |
+| [1314-matrix-block-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 ## Enumeration
 |  |
@@ -59,9 +60,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1314-matrix-block-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0001-two-sum) |
+## Matrix
+|  |
+| ------- |
+| [1314-matrix-block-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1314-matrix-block-sum) |
 <!---LeetCode Topics End-->
