@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0001-two-sum) |
 | [0078-subsets](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0078-subsets) |
+| [0128-longest-consecutive-sequence](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0204-count-primes) |
 | [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
@@ -117,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
