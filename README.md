@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1002-find-common-characters) |
 | [1314-matrix-block-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Enumeration
 |  |
 | ------- |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -111,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Binary Search
+|  |
+| ------- |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 <!---LeetCode Topics End-->
