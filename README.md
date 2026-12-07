@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0001-two-sum) |
 | [0078-subsets](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0078-subsets) |
 | [0204-count-primes](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0204-count-primes) |
+| [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1314-matrix-block-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1314-matrix-block-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Matrix
 |  |
