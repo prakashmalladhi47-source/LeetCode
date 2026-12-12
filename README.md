@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1002-find-common-characters](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1002-find-common-characters) |
 | [1314-matrix-block-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1314-matrix-block-sum) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Enumeration
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1314-matrix-block-sum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1314-matrix-block-sum) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
@@ -153,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0678-valid-parenthesis-string) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
