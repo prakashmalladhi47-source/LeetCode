@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0239-sliding-window-maximum) |
+| [0496-next-greater-element-i](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1002-find-common-characters](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1002-find-common-characters) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0496-next-greater-element-i](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1002-find-common-characters](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1002-find-common-characters) |
@@ -195,4 +198,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0239-sliding-window-maximum) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
