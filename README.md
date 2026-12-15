@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0204-count-primes) |
+| [0239-sliding-window-maximum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0525-contiguous-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1002-find-common-characters](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1002-find-common-characters) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Tree
 |  |
@@ -177,4 +179,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
