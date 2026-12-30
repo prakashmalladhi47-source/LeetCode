@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0078-subsets) |
+| [0191-number-of-1-bits](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0191-number-of-1-bits) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -256,4 +257,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
