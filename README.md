@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0338-counting-bits) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0338-counting-bits) |
 | [0678-valid-parenthesis-string](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0678-valid-parenthesis-string) |
 ## Greedy
 |  |
