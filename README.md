@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Enumeration
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0338-counting-bits) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -265,4 +267,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/0191-number-of-1-bits) |
+## Brainteaser
+|  |
+| ------- |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/prakashmalladhi47-source/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 <!---LeetCode Topics End-->
